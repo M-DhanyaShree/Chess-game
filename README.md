@@ -24,8 +24,8 @@ This project was built as part of our learning in **C Programming**.
 ## ▶️ How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/M-DhanyaShree/Sathurangam.git
-   cd Sathurangam
+   git clone https://github.com/M-DhanyaShree/Chess-game.git
+   cd Chess-game
 2. Compile the files :
    ```bash
    gcc *.c -o chess.exe
